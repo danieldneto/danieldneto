@@ -34,7 +34,7 @@
 
 ### Estatísticas do GitHub
 
-<div align="center">
+<div align="left">
   <img height="180em" src="https://streak-stats.demolab.com/?user=danieldouglas23&theme=radical&hide_border=true"/>
 </div>
 
