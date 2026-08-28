@@ -8,7 +8,7 @@
 
 ---
 
-###Tecnologias e Ferramentas
+### Tecnologias e Ferramentas
 
 **Mobile & Frontend:** <br>
 <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white" />
@@ -25,13 +25,13 @@
 
 ---
 
-###Projetos em Destaque
+### Projetos em Destaque
 
 *   **Capsys PDF** (Multiplataforma)
     Aplicativo mobile de gerenciamento PDFs. Desenvolvido com **Flutter e Dart** e com um motor nativo em **C#**, integrando **Google ML Kit** para processamento de OCR avançado.
 ---
 
-###Estatísticas do GitHub
+### Estatísticas do GitHub
 
 <div align="center">
   <img height="180em" src="https://streak-stats.demolab.com/?user=danieldouglas23&theme=radical&hide_border=true"/>
@@ -39,7 +39,7 @@
 
 ---
 
-###Como me encontrar
+### Como me encontrar
 
 - **LinkedIn:** [linkedin.com/in/danieldouglas23](https://linkedin.com/in/danieldouglas23)
 - **E-mail:** [danieldouglas26@outlook.com](mailto:danieldouglas26@outlook.com)
