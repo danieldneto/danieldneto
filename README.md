@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Daniel!</h1>
+<h1 align="center">Olá, eu sou o Daniel Douglas!</h1>
 
 <h3 align="center">Full-Stack Developer | Analista de TI | Java | Javascript | SQL | Bacharelado em Engenharia de Software</h3>
 
@@ -8,7 +8,7 @@
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+###Tecnologias e Ferramentas
 
 **Mobile & Frontend:** <br>
 <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white" />
@@ -25,27 +25,25 @@
 
 ---
 
-### 🚀 Projetos em Destaque
+###Projetos em Destaque
 
 *   **Capsys PDF** (Multiplataforma)
     Aplicativo mobile de gerenciamento PDFs. Desenvolvido com **Flutter e Dart** e com um motor nativo em **C#**, integrando **Google ML Kit** para processamento de OCR avançado.
 ---
 
-### 📊 Estatísticas do GitHub
+###Estatísticas do GitHub
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=danieldouglas23&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danieldouglas23&layout=compact&langs_count=7&theme=radical"/>
+  <img height="180em" src="https://streak-stats.demolab.com/?user=danieldouglas23&theme=radical&hide_border=true"/>
 </div>
-<br>
+
 ---
 
-### 📫 Como me encontrar
+###Como me encontrar
 
 - **LinkedIn:** [linkedin.com/in/danieldouglas23](https://linkedin.com/in/danieldouglas23)
 - **E-mail:** [danieldouglas26@outlook.com](mailto:danieldouglas26@outlook.com)
 
-"""
 <!--
 **danieldouglas26/danieldouglas26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
