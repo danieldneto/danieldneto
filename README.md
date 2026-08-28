@@ -1,4 +1,3 @@
-### Sobre mim
 
 <h1 align="left">Olá, eu sou o Daniel Douglas!</h1>
 
