@@ -1,8 +1,10 @@
-<h1 align="center">Olá, eu sou o Daniel Douglas!</h1>
+### Sobre mim
 
-<h3 align="center">Full-Stack Developer | Analista de TI | Java | Javascript | SQL | Bacharelado em Engenharia de Software</h3>
+<h1 align="left">Olá, eu sou o Daniel Douglas!</h1>
 
-<p align="center">
+<h3 align="left">Full-Stack Developer | Analista de TI | Java | Javascript | SQL | Bacharelado em Engenharia de Software</h3>
+
+<p align="left">
   Desenvolvedor Full-Stack no 7º período de Engenharia de Software. Sou apaixonado por usar a tecnologia para resolver problemas reais por meio de soluções eficientes (Gosto do desafio). Atuo desenvolvendo aplicativos mobile, arquiteturas web robustas e automatizando processos para otimizar negócios e facilitar a vida das pessoas (Principalmente a minha no dia a dia), sempre focado em evolução contínua.
 </p>
 
