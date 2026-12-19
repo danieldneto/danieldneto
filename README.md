@@ -42,7 +42,7 @@
 
 ### Como me encontrar
 
-- **LinkedIn:** [linkedin.com/in/danieldouglas23](https://linkedin.com/in/danieldouglas23)
+- **LinkedIn:** [linkedin.com/in/danieldneto](https://linkedin.com/in/danieldneto)
 - **E-mail:** [danieldouglas26@outlook.com](mailto:danieldouglas26@outlook.com)
 
 <!--
